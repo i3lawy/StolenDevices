@@ -50,3 +50,10 @@ On the public server, serve only `frontend/public/` as the HTTPS document root. 
 ## Existing data
 
 The schema script creates tables and seeds the regions. Existing MySQL records and uploaded files require a separate migration. Preserve record IDs and the original `APP_KEY` when importing existing National ID hashes. Match the region IDs before importing reports. Import old receipts and CR documents into the corresponding BLOB and MIME columns. The legacy path columns remain in the schema for migration. After importing explicit IDs, realign each affected Oracle identity with `START WITH LIMIT VALUE` before accepting new writes.
+
+
+## Project team
+
+- [@alsaihatim13-bot](https://github.com/alsaihatim13-bot)
+- [@FaisalAlghamdi862](https://github.com/FaisalAlghamdi862)
+- [@halswylm7-spec](https://github.com/halswylm7-spec)
