@@ -8,12 +8,19 @@
         </div>
 
 <?php if (CONTACT_PHONE !== ''): ?>
+                
         <div class="card">
+              
           <h2 class="card__title"><?= e(t('Call us')) ?></h2>
+              
           <p class="card__lede"><?= e(t('Talk to the support team during working hours.')) ?></p>
+              
           <p class="contact__value"><span dir="ltr"><?= e(CONTACT_PHONE) ?></span></p>
+              
           <a class="btn btn--dark contact__action" href="tel:<?= e(only_digits_and_letters(CONTACT_PHONE)) ?>"><?= e(t('Call')) ?></a>
+              
         </div>
+            
 <?php endif; ?>
 
         <div class="card">
