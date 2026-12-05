@@ -59,16 +59,7 @@ require FRONTEND_ROOT . '/templates/header.php';
     </div>
   </section>
 
-  <section class="panel panel--plain" data-screen-label="Services">
-    <h2 class="section-title"><?= e(t('Register your devices and report theft')) ?> <span class="muted"><?= e(t('so every check is accurate.')) ?></span></h2>
-    <div class="divider"><span class="tag divider__tag"><?= e(t('How it works')) ?></span></div>
-    <div class="steps">
-      <div><div class="step__icon step__icon--circle"></div><div class="step__name"><?= e(t('Serial lookup')) ?></div><p class="step__desc"><?= e(t('Anyone can check a serial or IMEI. No account needed.')) ?></p></div>
-      <div><div class="step__icon step__icon--square"></div><div class="step__name"><?= e(t('Register a device')) ?></div><p class="step__desc"><?= e(t('Add your phone, tablet or laptop with a PDF or JPG receipt.')) ?></p></div>
-      <div><div class="step__icon step__icon--diamond"></div><div class="step__name"><?= e(t('Report stolen')) ?></div><p class="step__desc"><?= e(t('File a report and the serial is flagged platform-wide at once.')) ?></p></div>
-      <div><div class="step__icon step__icon--solid"></div><div class="step__name"><?= e(t('Case officers')) ?></div><p class="step__desc"><?= e(t('Officers review reports, update cases and manage the blacklist.')) ?></p></div>
-    </div>
-  </section>
+  <!-- TASK-01: Restore the How it works section here. -->
 
   <section class="panel panel--cta" data-screen-label="CTA">
     <div class="cta">
